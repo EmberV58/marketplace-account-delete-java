@@ -1,0 +1,19 @@
+# marketplace-account-delete-java
+
+> A Spring-style Java example for account deletion with full session and credential revocation.
+
+## What this repository proves
+
+User outcome: Shows a complete deletion decision that revokes sessions and the account-owned key.
+Use case: marketplace account deletion
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc/v1`
+
+Infrai capabilities used: auth.session.list_for_user, auth.session.revoke, account.keys.revoke
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/MarketplaceAccountDeletionServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
